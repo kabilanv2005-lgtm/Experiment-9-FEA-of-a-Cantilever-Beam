@@ -32,9 +32,12 @@ RESULT:
 The given simulation was completed.
 
 IMAGE:
-<img width="1917" height="1078" alt="canti" src="https://github.com/user-attachments/assets/11373282-a6c1-431b-85b4-5eee53a701c6" />
+
+
+<img width="1600" height="851" alt="EX 9" src="https://github.com/user-attachments/assets/581b4328-5758-4212-8c16-d0f5121e00bf" />
+
+
 
 FILE:
-
-https://drive.google.com/file/d/16F9Zu0jWC6uygHR4NuLGHlU9o-ahYMFZ/view?usp=drive_link
+https://drive.google.com/file/d/1zYGPjolJ44vO1z5FvTeUCNn5h1Q7gK3Z/view?usp=drivesdk
 
